@@ -6,7 +6,8 @@
     "C1:critique:claude",
     "C1:critique:codex",
     "C1:synthesis",
-    "C1:formalize"
+    "C1:formalize",
+    "C1:audit"
   ],
   "calls": [
     {
@@ -63,6 +64,13 @@
       "agent": "claude",
       "phase": "formalize",
       "seconds": 2074.3,
+      "ok": true
+    },
+    {
+      "t": 1796267135.4375942,
+      "agent": "codex",
+      "phase": "audit",
+      "seconds": 241.1,
       "ok": true
     }
   ],
