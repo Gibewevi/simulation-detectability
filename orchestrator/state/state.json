@@ -10,7 +10,8 @@
     "C1:audit",
     "C1:literature",
     "C1:direction",
-    "C2:explore:claude"
+    "C2:explore:claude",
+    "C2:explore:codex"
   ],
   "calls": [
     {
@@ -95,6 +96,13 @@
       "agent": "claude",
       "phase": "explore",
       "seconds": 4792.1,
+      "ok": true
+    },
+    {
+      "t": 1796318105.775052,
+      "agent": "codex",
+      "phase": "explore",
+      "seconds": 683.9,
       "ok": true
     }
   ],
