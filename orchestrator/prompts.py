@@ -22,6 +22,8 @@ NON-NEGOTIABLE RULES
    incompleteness, cryptographic pseudorandomness, Wolpert's limits of inference, etc.).
 5. Be concrete: definitions, precise statements, proof sketches, counterexamples.
 6. Write in English (the repository language). Markdown. No preamble, no flattery.
+7. Link repository files with repo-root-relative paths (e.g. `/research/THEOREMS.md`), never
+   absolute local paths. Never write personal data (names, e-mails, local usernames).
 """
 
 EXPLORE = """\
