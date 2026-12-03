@@ -14,7 +14,8 @@
     "C2:explore:codex",
     "C2:critique:claude",
     "C2:critique:codex",
-    "C2:synthesis"
+    "C2:synthesis",
+    "C2:formalize"
   ],
   "calls": [
     {
@@ -127,6 +128,13 @@
       "agent": "claude",
       "phase": "synthesis",
       "seconds": 1470.9,
+      "ok": true
+    },
+    {
+      "t": 1796322041.424235,
+      "agent": "codex",
+      "phase": "formalize",
+      "seconds": 652.6,
       "ok": true
     }
   ],

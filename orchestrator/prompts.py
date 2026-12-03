@@ -140,8 +140,9 @@ HARD RULES (checked mechanically; violation = rejection):
   `extern`, or `set_option` that weakens checking.
 - Every theorem may depend only on the axioms propext, Classical.choice, Quot.sound.
 - Hypotheses must not contain the conclusion; no vacuous hypotheses (e.g. `False`, empty types).
-- Put everything in `namespace SimLab.Cycle{cycle:04d}`. First line(s): imports (`import SimLab`
-  and/or `import Mathlib`). Include a module docstring stating the informal theorem and the
+- Put everything in `namespace SimLab.Cycle{cycle:04d}`. First line(s): imports of specific modules
+  (e.g. `import SimLab.Computable`, `import Mathlib`). NEVER `import SimLab` (the root imports this
+  file: that would be an import cycle). Include a module docstring stating the informal theorem and the
   modelling gap.
 {repair}
 Output EXACTLY ONE fenced code block tagged `lean` containing the full file, then a short

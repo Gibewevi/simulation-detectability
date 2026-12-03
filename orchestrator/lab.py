@@ -157,6 +157,11 @@ def lean_gate(cycle: int, lean_src: str) -> tuple[bool, str, str]:
     import check_lean as CL
     rel = f"SimLab/Cycles/C{cycle:04d}.lean"
     path = LEAN_DIR / rel
+    # `import SimLab` would create an import cycle (the root imports this file): expand it into the
+    # root's current imports instead.
+    root_imports = [l for l in read(LEAN_DIR / "SimLab.lean").splitlines()
+                    if l.startswith("import ") and f"C{cycle:04d}" not in l]
+    lean_src = re.sub(r"^import SimLab\s*$", "\n".join(root_imports), lean_src, flags=re.M)
     write(path, lean_src)
     problems = CL.scan_forbidden([path])
     if problems:
