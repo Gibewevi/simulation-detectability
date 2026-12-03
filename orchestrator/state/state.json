@@ -1,5 +1,5 @@
 {
-  "cycle": 1,
+  "cycle": 2,
   "completed": [
     "C1:explore:claude",
     "C1:explore:codex",
@@ -90,8 +90,16 @@
       "ok": true
     }
   ],
-  "history": [],
-  "last_branch": "main",
+  "history": [
+    {
+      "cycle": 1,
+      "lean_ok": true,
+      "audit": "ACCEPT",
+      "max_similarity": 0.0,
+      "finished": "2026-12-03T03:21:09Z"
+    }
+  ],
+  "last_branch": "cycle/C0001",
   "directions": {},
   "status": "running"
 }
