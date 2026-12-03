@@ -7,7 +7,8 @@
     "C1:critique:codex",
     "C1:synthesis",
     "C1:formalize",
-    "C1:audit"
+    "C1:audit",
+    "C1:literature"
   ],
   "calls": [
     {
@@ -71,6 +72,13 @@
       "agent": "codex",
       "phase": "audit",
       "seconds": 241.1,
+      "ok": true
+    },
+    {
+      "t": 1796267698.5820405,
+      "agent": "codex",
+      "phase": "literature",
+      "seconds": 558.0,
       "ok": true
     }
   ],
