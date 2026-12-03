@@ -17,3 +17,4 @@ auth.json
 # OS
 Thumbs.db
 .DS_Store
+orchestrator/state/codex_threads.json
