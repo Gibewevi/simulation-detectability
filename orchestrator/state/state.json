@@ -2,7 +2,8 @@
   "cycle": 1,
   "completed": [
     "C1:explore:claude",
-    "C1:explore:codex"
+    "C1:explore:codex",
+    "C1:critique:claude"
   ],
   "calls": [
     {
@@ -31,6 +32,13 @@
       "agent": "codex",
       "phase": "explore",
       "seconds": 490.2,
+      "ok": true
+    },
+    {
+      "t": 1796262603.4107122,
+      "agent": "claude",
+      "phase": "critique",
+      "seconds": 985.0,
       "ok": true
     }
   ],
