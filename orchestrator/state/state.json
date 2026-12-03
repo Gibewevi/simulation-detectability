@@ -4,7 +4,8 @@
     "C1:explore:claude",
     "C1:explore:codex",
     "C1:critique:claude",
-    "C1:critique:codex"
+    "C1:critique:codex",
+    "C1:synthesis"
   ],
   "calls": [
     {
@@ -47,6 +48,13 @@
       "agent": "codex",
       "phase": "critique",
       "seconds": 921.2,
+      "ok": true
+    },
+    {
+      "t": 1796264404.162789,
+      "agent": "codex",
+      "phase": "synthesis",
+      "seconds": 869.2,
       "ok": true
     }
   ],
