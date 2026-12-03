@@ -1,0 +1,3 @@
+# Project-level Codex defaults (used by the Claude Code plugin `/codex:*` when this project is trusted).
+model = "gpt-6-astra"
+model_reasoning_effort = "max"

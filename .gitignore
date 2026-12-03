@@ -1,0 +1,19 @@
+# Lean / Lake
+lean/.lake/
+.lake/
+# Python
+__pycache__/
+*.pyc
+.venv/
+# Orchestrator runtime (local only; durable state is committed separately)
+orchestrator/runtime/
+orchestrator/state/PAUSE
+orchestrator/state/*.lock
+# Secrets — never commit
+.env
+*.key
+auth.json
+.credentials.json
+# OS
+Thumbs.db
+.DS_Store

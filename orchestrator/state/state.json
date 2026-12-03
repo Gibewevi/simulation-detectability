@@ -1,0 +1,24 @@
+{
+  "cycle": 1,
+  "completed": [],
+  "calls": [
+    {
+      "t": 1796257685.6649566,
+      "agent": "claude",
+      "phase": "ping",
+      "seconds": 4.7,
+      "ok": true
+    },
+    {
+      "t": 1796257696.3250039,
+      "agent": "codex",
+      "phase": "ping",
+      "seconds": 5.6,
+      "ok": true
+    }
+  ],
+  "history": [],
+  "last_branch": "main",
+  "directions": {},
+  "status": "idle"
+}
