@@ -1,6 +1,16 @@
 {
-  "cycle": 1,
-  "completed": [],
+  "cycle": 2,
+  "completed": [
+    "C1:explore:claude",
+    "C1:explore:codex",
+    "C1:critique:claude",
+    "C1:critique:codex",
+    "C1:synthesis",
+    "C1:formalize",
+    "C1:audit",
+    "C1:literature",
+    "C1:direction"
+  ],
   "calls": [
     {
       "t": 1796257685.6649566,
@@ -15,10 +25,81 @@
       "phase": "ping",
       "seconds": 5.6,
       "ok": true
+    },
+    {
+      "t": 1796261117.7812293,
+      "agent": "claude",
+      "phase": "explore",
+      "seconds": 3143.1,
+      "ok": true
+    },
+    {
+      "t": 1796261613.2453835,
+      "agent": "codex",
+      "phase": "explore",
+      "seconds": 490.2,
+      "ok": true
+    },
+    {
+      "t": 1796262603.4107122,
+      "agent": "claude",
+      "phase": "critique",
+      "seconds": 985.0,
+      "ok": true
+    },
+    {
+      "t": 1796263529.7315967,
+      "agent": "codex",
+      "phase": "critique",
+      "seconds": 921.2,
+      "ok": true
+    },
+    {
+      "t": 1796264404.162789,
+      "agent": "codex",
+      "phase": "synthesis",
+      "seconds": 869.2,
+      "ok": true
+    },
+    {
+      "t": 1796266483.6520846,
+      "agent": "claude",
+      "phase": "formalize",
+      "seconds": 2074.3,
+      "ok": true
+    },
+    {
+      "t": 1796267135.4375942,
+      "agent": "codex",
+      "phase": "audit",
+      "seconds": 241.1,
+      "ok": true
+    },
+    {
+      "t": 1796267698.5820405,
+      "agent": "codex",
+      "phase": "literature",
+      "seconds": 558.0,
+      "ok": true
+    },
+    {
+      "t": 1796268069.143651,
+      "agent": "codex",
+      "phase": "direction",
+      "seconds": 365.4,
+      "ok": true
     }
   ],
-  "history": [],
-  "last_branch": "main",
+  "history": [
+    {
+      "cycle": 1,
+      "lean_ok": true,
+      "audit": "ACCEPT",
+      "max_similarity": 0.0,
+      "finished": "2026-12-03T03:21:09Z"
+    }
+  ],
+  "last_branch": "cycle/C0001",
   "directions": {},
   "status": "idle"
 }

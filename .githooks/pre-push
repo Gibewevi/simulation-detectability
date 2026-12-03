@@ -1,0 +1,10 @@
+#!/bin/sh
+# Free substitute for GitHub branch protection (unavailable on private repos without GitHub Pro):
+# refuse any push that updates `main` unless the Lean verification gate passes locally.
+while read local_ref local_sha remote_ref remote_sha; do
+  if [ "$remote_ref" = "refs/heads/main" ]; then
+    echo "pre-push: push to main detected -> running scripts/check_lean.py"
+    python scripts/check_lean.py || { echo "pre-push: Lean gate FAILED, push to main refused."; exit 1; }
+  fi
+done
+exit 0

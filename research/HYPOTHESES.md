@@ -12,3 +12,4 @@ never establishes any item of this file. Each hypothesis has an ID that results 
 | P5 | Observer is passive (its choices do not influence the stream) | Cycle 0 | Unrealistic for experimentalists; see NEXT_TASKS (interactive model) |
 | P6 | Quantum measurement outcomes are part of the stream and, in a fundamental world, are not computable | (future) | Contested; Calude & Svozil-style arguments rely on value indefiniteness (Kochen–Specker) — to be verified |
 | P7 | Free choice / measurement independence of the observer's settings | (future, Bell) | Exactly what a global simulator can violate: any Bell-type certification must address it |
+| P8 | The host emulates an internal device through a narrow command interface with bounded persistent memory and no access to the observer's memory | R1 | Strong; true for a sub-simulator/device, unjustified for a whole-universe host |
