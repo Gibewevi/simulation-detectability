@@ -48,7 +48,11 @@ Open tasks (NEXT_TASKS.md):
 You may read any file of the repository (read-only), e.g. lean/SimLab/*.lean.
 
 TASK. Pick ONE direction (from the open tasks or a new one you justify) that could yield a
-NON-TRIVIAL new theorem about internal detectability of simulation. Produce:
+NON-TRIVIAL new theorem about internal detectability of simulation.
+LESSON FROM CYCLE 1: both AIs proposed results that turned out to be known (CHSH statistical
+strength, Karpelevič radial gap). You have web search: BEFORE committing to your main claim,
+search the literature for it and say what you found. Prefer a harder statement that survives this
+check over an easy one that does not. Produce:
 
 ## Direction
 Why this direction, why it is not already settled by the proved results.
@@ -85,7 +89,8 @@ For each claim: concrete counterexample, gap in proof, or confirmation (be speci
 ## Hidden assumptions
 Assumptions that are implicit, physically unjustified, or that contain the conclusion.
 ## Prior work
-Known results that already contain or imply the claims (only references you are sure exist).
+Known results that already contain or imply the claims. Use web search to check; give arXiv/DOI
+identifiers for every reference you rely on.
 ## Salvage
 The strongest correct and non-trivial statement that survives your critique.
 """

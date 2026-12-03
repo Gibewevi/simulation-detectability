@@ -290,7 +290,7 @@ class Lab:
             key = f"C{c}:explore:{a}"
             if not self.done(key):
                 role = "principal investigator" if R["principal"] == a else "contradictor"
-                txt = self.ask(a, P.EXPLORE.format(**ctx, role=role), "explore")
+                txt = self.ask(a, P.EXPLORE.format(**ctx, role=role), "explore", web=True)
                 write(d / f"explore-{a}.md", f"# Cycle {c} — independent exploration by {a}\n\n{txt}")
                 self.mark(key, f"cycle {c}: exploration by {a}")
 
@@ -300,7 +300,7 @@ class Lab:
             key = f"C{c}:critique:{a}"
             if not self.done(key):
                 work = read(d / f"explore-{author}.md")
-                txt = self.ask(a, P.CRITIQUE.format(**ctx, author=author, work=work), "critique")
+                txt = self.ask(a, P.CRITIQUE.format(**ctx, author=author, work=work), "critique", web=True)
                 write(ROOT / "counterexamples" / f"C{c:04d}-{a}-on-{author}.md",
                       f"# Cycle {c} — {a} attacks {author}'s exploration\n\n{txt}")
                 self.mark(key, f"cycle {c}: critique by {a} of {author}")

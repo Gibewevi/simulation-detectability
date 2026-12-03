@@ -9,7 +9,8 @@
     "C1:formalize",
     "C1:audit",
     "C1:literature",
-    "C1:direction"
+    "C1:direction",
+    "C2:explore:claude"
   ],
   "calls": [
     {
@@ -88,6 +89,13 @@
       "phase": "direction",
       "seconds": 365.4,
       "ok": true
+    },
+    {
+      "t": 1796317416.6856651,
+      "agent": "claude",
+      "phase": "explore",
+      "seconds": 4792.1,
+      "ok": true
     }
   ],
   "history": [
@@ -99,7 +107,7 @@
       "finished": "2026-12-03T03:21:09Z"
     }
   ],
-  "last_branch": "cycle/C0001",
+  "last_branch": "main",
   "directions": {},
-  "status": "idle"
+  "status": "running"
 }
