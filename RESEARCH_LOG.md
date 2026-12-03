@@ -21,3 +21,15 @@ Chronological record of discoveries **and failures**. Appended automatically by 
   (arXiv:2609.26058). Novelty claim withdrawn. Surviving candidates: R2 (bad approximability ⇔ uniform
   cubic resolvent bound), R3 (Liouville angles), explicit L7 constant.
 - Relevance to simulation detection remains limited to command-interface hosts (P8).
+
+## Cycle 1 — 2026-12-03T03:21:09Z
+Roles: {'principal': 'codex', 'contradictor': 'claude', 'formalist': 'claude', 'auditor': 'codex'}. Lean: PASS (1 attempt(s)); audit: ACCEPT.
+
+- Cycle 1: Codex principal, Claude formalist, Codex auditor; CHSH–TV upper bound accepted on the first formalization attempt, with recorded `AXIOM-AUDIT checked=68 bad=0`.
+- Lean verification includes the probability cap and zero-dependence attainment; positive-dependence sharpness and sequential/computational extensions remain paper candidates.
+- Derived candidate exact expected-KL event tradeoffs, mean-rate bounds, and minimum-compatible-dependence characterization; actual hidden cost remains observationally unidentified.
+- Corrected the budget distinction: fixed expected total cost permits polynomially decaying worst-case passing probability, while sufficiently small per-history cost permits exponential discrimination.
+- Refuted pointwise PPT detection criteria, stochastic-program counting arguments, marginal-setting concentration, and blanket necessity of vanishing dependence.
+- Abandoned the faithful-randomness/no-anticipation characterization; general verifier-leakage attacks, exact bounded-time planting claims, and advice-resistant oracle claims remain unsupported.
+- Literature established prior TV sharpness, quantum KL optimality, and the single-round information/relative-entropy identity; no medium or likely-new originality claim survives.
+- Preserved the ontology obstruction and P8; proposed P9–P13 remain physical assumptions. Next priorities: separate setting generators, independent sequential audits, and subsystem-based observability.

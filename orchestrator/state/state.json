@@ -8,7 +8,8 @@
     "C1:synthesis",
     "C1:formalize",
     "C1:audit",
-    "C1:literature"
+    "C1:literature",
+    "C1:direction"
   ],
   "calls": [
     {
@@ -79,6 +80,13 @@
       "agent": "codex",
       "phase": "literature",
       "seconds": 558.0,
+      "ok": true
+    },
+    {
+      "t": 1796268069.143651,
+      "agent": "codex",
+      "phase": "direction",
+      "seconds": 365.4,
       "ok": true
     }
   ],
