@@ -38,3 +38,13 @@ histories `hist x n`, observers = arbitrary maps `List Bool → Bool` (no comput
   hypothesis: (H-pass) passive single-stream observation, (H-count) countably many host programs,
   (H-univ) unbounded host resources (every finite history reproducible), (H-cert) success = truth
   in *every* world (no probability, no resource bounds). See `NEXT_TASKS.md`.
+
+## Dialogue results (Claude × Codex direct channel, 2026-12-02)
+
+| # | Statement | Source | Status |
+|---|---|---|---|
+| D1.1 | Exact operational emulation: computable kernels + fresh randomness + unbounded host ⇒ identical transcript laws for every adaptive policy | Codex | PROVED (paper), baseline (originality LOW) |
+| D1.2 | A total computable observer that eventually accepts every computable stream eventually accepts every stream of a dense open set (⇒ C0.1 and the λ-a.s. version) | Codex, strengthening Claude's C0.1 | PROVED (paper), cross-audited; Lean target |
+| D1.3 | For every η>0 a computable observer eventually accepts all computable streams and rejects with λ-probability ≥ 1−η | Codex | PROVED (paper) |
+| R1 | **Classical memory for a golden-angle qubit rotation: N*(T) = Θ(T^{1/3})** (command-interface simulators) | Codex (proof), Claude (audit) | PROVED (paper), cross-audited; novelty LIKELY-NEW, UNVERIFIED — `research/results/R1-qubit-rotation-memory.md` |
+| R1.L7 | ‖(e^{iθ}I − P)^{-1}‖_∞ ≤ 24N³ for every N×N stochastic P, θ = 2π(√5−1)/2 | Codex | PROVED (paper); Lean target |
