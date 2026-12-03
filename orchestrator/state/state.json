@@ -15,7 +15,8 @@
     "C2:critique:claude",
     "C2:critique:codex",
     "C2:synthesis",
-    "C2:formalize"
+    "C2:formalize",
+    "C2:audit"
   ],
   "calls": [
     {
@@ -135,6 +136,13 @@
       "agent": "codex",
       "phase": "formalize",
       "seconds": 652.6,
+      "ok": true
+    },
+    {
+      "t": 1796322858.3720596,
+      "agent": "claude",
+      "phase": "audit",
+      "seconds": 707.6,
       "ok": true
     }
   ],
