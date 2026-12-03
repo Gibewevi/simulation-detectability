@@ -3,7 +3,8 @@
   "completed": [
     "C1:explore:claude",
     "C1:explore:codex",
-    "C1:critique:claude"
+    "C1:critique:claude",
+    "C1:critique:codex"
   ],
   "calls": [
     {
@@ -39,6 +40,13 @@
       "agent": "claude",
       "phase": "critique",
       "seconds": 985.0,
+      "ok": true
+    },
+    {
+      "t": 1796263529.7315967,
+      "agent": "codex",
+      "phase": "critique",
+      "seconds": 921.2,
       "ok": true
     }
   ],
