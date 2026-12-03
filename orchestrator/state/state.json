@@ -11,7 +11,8 @@
     "C1:literature",
     "C1:direction",
     "C2:explore:claude",
-    "C2:explore:codex"
+    "C2:explore:codex",
+    "C2:critique:claude"
   ],
   "calls": [
     {
@@ -103,6 +104,13 @@
       "agent": "codex",
       "phase": "explore",
       "seconds": 683.9,
+      "ok": true
+    },
+    {
+      "t": 1796319305.5667346,
+      "agent": "claude",
+      "phase": "critique",
+      "seconds": 1194.6,
       "ok": true
     }
   ],
