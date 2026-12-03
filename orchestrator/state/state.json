@@ -152,6 +152,20 @@
       "phase": "literature",
       "seconds": 239.3,
       "ok": true
+    },
+    {
+      "t": 1796323110.145974,
+      "agent": "claude",
+      "phase": "direction",
+      "seconds": 2.1,
+      "ok": false
+    },
+    {
+      "t": 1796323117.123151,
+      "agent": "claude",
+      "phase": "direction",
+      "seconds": 2.0,
+      "ok": false
     }
   ],
   "history": [
@@ -165,5 +179,5 @@
   ],
   "last_branch": "main",
   "directions": {},
-  "status": "running"
+  "status": "error: claude error in phase direction: You've hit your 5-hour limit · resets 3:40pm (America/Toronto)"
 }
