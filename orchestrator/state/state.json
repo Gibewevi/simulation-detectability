@@ -17,7 +17,8 @@
     "C2:synthesis",
     "C2:formalize",
     "C2:audit",
-    "C2:literature"
+    "C2:literature",
+    "C2:direction"
   ],
   "calls": [
     {
@@ -166,6 +167,13 @@
       "phase": "direction",
       "seconds": 2.0,
       "ok": false
+    },
+    {
+      "t": 1796345294.2755258,
+      "agent": "claude",
+      "phase": "direction",
+      "seconds": 1037.4,
+      "ok": true
     }
   ],
   "history": [
@@ -179,5 +187,5 @@
   ],
   "last_branch": "main",
   "directions": {},
-  "status": "error: claude error in phase direction: You've hit your 5-hour limit · resets 3:40pm (America/Toronto)"
+  "status": "running"
 }

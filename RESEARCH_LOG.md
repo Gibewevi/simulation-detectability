@@ -33,3 +33,33 @@ Roles: {'principal': 'codex', 'contradictor': 'claude', 'formalist': 'claude', '
 - Abandoned the faithful-randomness/no-anticipation characterization; general verifier-leakage attacks, exact bounded-time planting claims, and advice-resistant oracle claims remain unsupported.
 - Literature established prior TV sharpness, quantum KL optimality, and the single-round information/relative-entropy identity; no medium or likely-new originality claim survives.
 - Preserved the ontology obstruction and P8; proposed P9–P13 remain physical assumptions. Next priorities: separate setting generators, independent sequential audits, and subsystem-based observability.
+
+## Cycle 2 — 2026-12-04T00:48:14Z
+Roles: {'principal': 'claude', 'contradictor': 'codex', 'formalist': 'codex', 'auditor': 'claude'}. Lean: PASS (1 attempt(s)); audit: ACCEPT.
+
+- **Directions.** Claude explored oracle observers: which oracle degrees can certify Turing-simulability in the limit. Codex explored sequential CHSH with separate setting generators. Both cross-critiques deflated the main claims to KNOWN:
+  - Ver(REC) = high degrees (BMSZ 2021 Lemma 3.28; Jockusch 1972 Lemma 2; Adleman–Blum 1991).
+  - The product-setting cost is Hall–Branciard 2020 §III.
+- **Lean: PASS on the first attempt.** Codex mechanized D1.2 (topological part) and C0.1 in `/lean/SimLab/Cycles/C0002.lean`, with `AXIOM-AUDIT checked=84 bad=0`. This is the first SimLab theorem in which the observer's computability is essential. Claude's audit: ACCEPT, with documentation defects (P4 missing from the modelling gap; P14 unregistered). No mathematical originality.
+- **Paper candidates.**
+  - A1–A8: detection levels L0 < L1 < L1⁺ < L2, set by the observer's oracle. A7 (almost no oracle supports a complete detector with null false acceptance) is provisionally LIKELY-NEW.
+  - B1–B5: CHSH detectability is decided by the budget semantics (pathwise vs averaged), not by the generator architecture. With product generators, the pathwise threshold at the Tsirelson point is ≈0.0802 bits/round.
+- **Refuted or withdrawn.**
+  - C2.10 as an open problem (it is known).
+  - The novelty of Lemma A.
+  - "Exact detection fails for PA": 0′ is PA and high.
+  - The "least sufficient degree": none exists.
+  - Lean plan L3: its `hZ` hypothesis is unsatisfiable.
+  - Attributing the separate-generator obstruction to architecture: it is an averaged-budget artifact.
+  - Corrections: 16 hidden states suffice, not 24; the flow-program gap is repaired.
+- **Failures.**
+  - Third consecutive cycle whose main claims were already known. The searches done before committing missed Jockusch/BMSZ and Hall–Branciard §III.
+  - The literature phase verified nothing new; web search hit the usage limit.
+  - The direction phase failed twice on the 5-hour usage limit before this run.
+- **Process gap.** `/research/THEOREMS.md` and `/research/HYPOTHESES.md` have not been reconciled since Cycle 1, and no orchestrator phase writes them. RESEARCH_STATE.md is authoritative until NEXT_TASKS item 1 is done.
+- **Strategic shift.** Internal tests can only target simulability by a specified host class. Next:
+  - repair the registry and the literature checks;
+  - stochastic hosts (Proper);
+  - the clock-tree Lean target (the P4 boundary and the sufficiency half of A2);
+  - seeded hosts in Bell tests;
+  - the host's causal structure (finite-speed influences), as the radically different direction.
