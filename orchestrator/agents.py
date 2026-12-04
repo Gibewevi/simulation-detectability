@@ -32,6 +32,7 @@ class UsageLimitError(AgentError):
 _LIMIT_MARKERS = (
     "usage limit", "rate limit", "limit reached", "requires usage credits", "usage credits",
     "quota", "too many requests", "429", "upgrade your plan", "hit your limit",
+    "hour limit", "hit your", "resets ", "weekly limit",
 )
 
 

@@ -8,15 +8,15 @@ kind = "claude"
 # (claude-fable-5-2 was tested on 2026-12-02 and requires paid usage credits -> not used.)
 model = "claude-opus-5-5"
 effort = "max"                 # CLI levels: low | medium | high | xhigh | max
-timeout_s = 3600
+timeout_s = 5400
 
 [agents.codex]
 kind = "codex"
 model = "gpt-6-astra"          # "Frontier intelligence for the most demanding work"
 effort = "max"                 # low | medium | high | xhigh | max | ultra
 effort_explore = "ultra"       # deepest setting ("max reasoning + automatic delegation") for exploration only
-timeout_s = 3600
-web_search = "live"            # used only in the literature phase
+timeout_s = 5400
+web_search = "live"            # exploration, critique and literature phases
 
 [budget]
 max_cycles_per_run = 1         # a "run" = one invocation of `lab.py run`

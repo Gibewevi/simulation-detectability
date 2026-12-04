@@ -1,5 +1,5 @@
 {
-  "cycle": 2,
+  "cycle": 3,
   "completed": [
     "C1:explore:claude",
     "C1:explore:codex",
@@ -9,7 +9,16 @@
     "C1:formalize",
     "C1:audit",
     "C1:literature",
-    "C1:direction"
+    "C1:direction",
+    "C2:explore:claude",
+    "C2:explore:codex",
+    "C2:critique:claude",
+    "C2:critique:codex",
+    "C2:synthesis",
+    "C2:formalize",
+    "C2:audit",
+    "C2:literature",
+    "C2:direction"
   ],
   "calls": [
     {
@@ -88,6 +97,83 @@
       "phase": "direction",
       "seconds": 365.4,
       "ok": true
+    },
+    {
+      "t": 1796317416.6856651,
+      "agent": "claude",
+      "phase": "explore",
+      "seconds": 4792.1,
+      "ok": true
+    },
+    {
+      "t": 1796318105.775052,
+      "agent": "codex",
+      "phase": "explore",
+      "seconds": 683.9,
+      "ok": true
+    },
+    {
+      "t": 1796319305.5667346,
+      "agent": "claude",
+      "phase": "critique",
+      "seconds": 1194.6,
+      "ok": true
+    },
+    {
+      "t": 1796319907.6286242,
+      "agent": "codex",
+      "phase": "critique",
+      "seconds": 596.9,
+      "ok": true
+    },
+    {
+      "t": 1796321383.677809,
+      "agent": "claude",
+      "phase": "synthesis",
+      "seconds": 1470.9,
+      "ok": true
+    },
+    {
+      "t": 1796322041.424235,
+      "agent": "codex",
+      "phase": "formalize",
+      "seconds": 652.6,
+      "ok": true
+    },
+    {
+      "t": 1796322858.3720596,
+      "agent": "claude",
+      "phase": "audit",
+      "seconds": 707.6,
+      "ok": true
+    },
+    {
+      "t": 1796323102.8620532,
+      "agent": "claude",
+      "phase": "literature",
+      "seconds": 239.3,
+      "ok": true
+    },
+    {
+      "t": 1796323110.145974,
+      "agent": "claude",
+      "phase": "direction",
+      "seconds": 2.1,
+      "ok": false
+    },
+    {
+      "t": 1796323117.123151,
+      "agent": "claude",
+      "phase": "direction",
+      "seconds": 2.0,
+      "ok": false
+    },
+    {
+      "t": 1796345294.2755258,
+      "agent": "claude",
+      "phase": "direction",
+      "seconds": 1037.4,
+      "ok": true
     }
   ],
   "history": [
@@ -97,9 +183,16 @@
       "audit": "ACCEPT",
       "max_similarity": 0.0,
       "finished": "2026-12-03T03:21:09Z"
+    },
+    {
+      "cycle": 2,
+      "lean_ok": true,
+      "audit": "ACCEPT",
+      "max_similarity": 0.001,
+      "finished": "2026-12-04T00:48:14Z"
     }
   ],
-  "last_branch": "cycle/C0001",
+  "last_branch": "cycle/C0002",
   "directions": {},
   "status": "idle"
 }

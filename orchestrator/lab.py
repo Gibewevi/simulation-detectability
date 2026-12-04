@@ -157,6 +157,11 @@ def lean_gate(cycle: int, lean_src: str) -> tuple[bool, str, str]:
     import check_lean as CL
     rel = f"SimLab/Cycles/C{cycle:04d}.lean"
     path = LEAN_DIR / rel
+    # `import SimLab` would create an import cycle (the root imports this file): expand it into the
+    # root's current imports instead.
+    root_imports = [l for l in read(LEAN_DIR / "SimLab.lean").splitlines()
+                    if l.startswith("import ") and f"C{cycle:04d}" not in l]
+    lean_src = re.sub(r"^import SimLab\s*$", "\n".join(root_imports), lean_src, flags=re.M)
     write(path, lean_src)
     problems = CL.scan_forbidden([path])
     if problems:
@@ -290,7 +295,7 @@ class Lab:
             key = f"C{c}:explore:{a}"
             if not self.done(key):
                 role = "principal investigator" if R["principal"] == a else "contradictor"
-                txt = self.ask(a, P.EXPLORE.format(**ctx, role=role), "explore")
+                txt = self.ask(a, P.EXPLORE.format(**ctx, role=role), "explore", web=True)
                 write(d / f"explore-{a}.md", f"# Cycle {c} — independent exploration by {a}\n\n{txt}")
                 self.mark(key, f"cycle {c}: exploration by {a}")
 
@@ -300,7 +305,7 @@ class Lab:
             key = f"C{c}:critique:{a}"
             if not self.done(key):
                 work = read(d / f"explore-{author}.md")
-                txt = self.ask(a, P.CRITIQUE.format(**ctx, author=author, work=work), "critique")
+                txt = self.ask(a, P.CRITIQUE.format(**ctx, author=author, work=work), "critique", web=True)
                 write(ROOT / "counterexamples" / f"C{c:04d}-{a}-on-{author}.md",
                       f"# Cycle {c} — {a} attacks {author}'s exploration\n\n{txt}")
                 self.mark(key, f"cycle {c}: critique by {a} of {author}")
